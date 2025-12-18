@@ -1,0 +1,20 @@
+{
+  "name": "chord-improv",
+  "version": "1.0.0",
+  "description": "Slidev presentation for chord progressions during jam sessions",
+  "type": "module",
+  "scripts": {
+    "dev": "slidev",
+    "build": "slidev build",
+    "export": "slidev export",
+    "deploy": "npm run build && wrangler pages deploy dist"
+  },
+  "dependencies": {
+    "@slidev/cli": "^0.50.0",
+    "@slidev/theme-default": "*"
+  },
+  "devDependencies": {
+    "@iconify-json/mdi": "^1.1.0",
+    "wrangler": "^4.55.0"
+  }
+}
